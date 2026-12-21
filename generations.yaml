@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Changan_Eado"
+
+generations:
+  - name: "Eado Plus"
+    start_year: 2020
+    end_year: 2026
+    description: "A compact sedan with a 1.4 turbo petrol engine, the larger successor to the Eado."
